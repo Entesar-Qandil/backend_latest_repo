@@ -1,0 +1,25 @@
+### CREATE
+POST http://localhost:8080/api/favorites
+Content-Type: application/json
+
+{
+  "catId": "abc123",
+  "userId": 1
+}
+
+### LIST ALL
+GET http://localhost:8080/api/favorites
+
+### LIST BY USER
+GET http://localhost:8080/api/favorites?userId=1
+
+### UPDATE
+PUT http://localhost:8080/api/favorites/1
+Content-Type: application/json
+
+{
+  "catId": "xyz789"
+}
+
+### DELETE
+DELETE http://localhost:8080/api/favorites/1
